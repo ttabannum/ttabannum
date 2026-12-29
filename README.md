@@ -1,4 +1,4 @@
-<img src="banner.png" alt="Tasneem Tabannum. Creativity has no boundaries. A grid of squares turning into colourful birds." width="100%">
+<img src="banner-animated.gif" alt="Tasneem Tabannum. Creativity has no boundaries. A grid of squares turning into colourful birds." width="100%">
 
 # Hi, I'm Tasneem
 
